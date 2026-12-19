@@ -4,9 +4,9 @@ A used 70s and 80s vinyl record store. The public page lists albums pulled live 
  
 Built for Assignment 3 (Dynamic Website).
  
-- **Live site:** [PASTE YOUR GITHUB PAGES URL]
+- **Live site:** https://jondbrown2007.github.io/Assignment-3/
 - **Figma mockup:** https://www.figma.com/design/zysetYtriLI5HeF49BkUUW](https://www.figma.com/design/zysetYtriLI5HeF49BkUUW/GDES208-Assignment3-JonathanBrown?node-id=0-1&t=CZLY9f1JD5fz7C9L-1
-- **Repository:** [PASTE YOUR GITHUB REPO URL]
+- **Repository:** https://github.com/jondbrown2007/Assignment-3
  
 ## Features
  
@@ -121,7 +121,7 @@ The Firebase web config values are not secrets. The security rules are what prot
  
 ## Admin access for marking
  
-- **Login page:** [PASTE YOUR LIVE URL]/login.html
+- **Login page:** https://jondbrown2007.github.io/Assignment-3/login.html
 - **Test account:** jondbrown2007@gmail.com
 - **Password:** ADMIN1
 
@@ -134,6 +134,5 @@ Design direction: a 70s and 80s record shop. Walnut brown, mustard, burnt orange
 ## Credits and citations
  
 - Firebase setup and SDK usage adapted from the official documentation: https://firebase.google.com/docs/database/web/start
-- [ADD OTHER SOURCES, for example Firebase Authentication docs, CSS line-clamp or grid references, and the URL of each]
-- Code was written with help from GitHub Copilot and reviewed and tested by the author. [EDIT THIS LINE TO MATCH YOUR COURSE'S AI POLICY]
+- Code was written with help from GitHub Copilot and reviewed and tested by the author.
 - Album names, artists and labels are used as sample data for a student project. Cover images are used for demonstration purposes only.
