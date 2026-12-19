@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3B2416">
+  <title>Login — Groove Crate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Groove Crate<span class="wordmark-dot">.</span></a>
+    <a class="nav-login" href="index.html">Back to the shop <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="auth-main">
+    <section class="auth-card">
+      <p class="eyebrow">Backstage pass</p>
+      <h1>Welcome back.</h1>
+      <p class="auth-intro">Sign in to manage the Groove Crate catalog.</p>
+      <form id="login-form" novalidate>
+        <label class="field-label" for="email">Email address</label>
+        <input class="text-input" id="email" name="email" type="email" autocomplete="username" required>
+        <label class="field-label" for="password">Password</label>
+        <input class="text-input" id="password" name="password" type="password" autocomplete="current-password" required>
+        <p class="form-message" id="login-message" role="alert" aria-live="polite"></p>
+        <button class="button button-dark button-wide" id="login-submit" type="submit">Log in</button>
+      </form>
+      <a class="back-link" href="index.html">← Back to Groove Crate</a>
+    </section>
+  </main>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

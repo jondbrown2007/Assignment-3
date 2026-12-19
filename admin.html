@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3B2416">
+  <title>Catalog admin — Groove Crate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-page">
+  <div id="auth-wait" class="auth-wait" role="status">Checking your backstage pass…</div>
+  <div id="admin-dashboard" hidden>
+    <header class="admin-header">
+      <a class="wordmark" href="index.html">Groove Crate<span class="wordmark-dot">.</span></a>
+      <div class="admin-user">
+        <span id="signed-in-email"></span>
+        <a class="nav-login" href="index.html">View shop <span aria-hidden="true">↗</span></a>
+        <button class="button button-small button-outline" id="logout-button" type="button">Log out</button>
+      </div>
+    </header>
+    <main class="admin-main">
+      <div class="admin-title-row">
+        <div>
+          <p class="eyebrow">Manage the collection</p>
+          <h1>The back room</h1>
+        </div>
+      </div>
+      <div class="admin-tabs" role="tablist" aria-label="Catalog sections">
+        <button class="admin-tab is-active" id="labels-tab" type="button" role="tab" aria-selected="true">Labels</button>
+        <button class="admin-tab" id="albums-tab" type="button" role="tab" aria-selected="false">Albums</button>
+      </div>
+      <section class="admin-panel" id="labels-panel" role="tabpanel" aria-labelledby="labels-tab">
+        <div class="panel-heading">
+          <div><h2>Record labels</h2><p>Keep your label directory up to date.</p></div>
+          <button class="button button-dark" id="add-label" type="button">Add label <span aria-hidden="true">＋</span></button>
+        </div>
+        <p class="admin-notice" id="labels-notice" role="status" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Label</th><th>Website</th><th>Picture</th><th>Actions</th></tr></thead>
+            <tbody id="labels-list"></tbody>
+          </table>
+          <p class="list-empty" id="labels-empty">No labels yet. Add your first label.</p>
+        </div>
+      </section>
+      <section class="admin-panel" id="albums-panel" role="tabpanel" aria-labelledby="albums-tab" hidden>
+        <div class="panel-heading">
+          <div><h2>Albums</h2><p>Manage records available in the public crate.</p></div>
+          <button class="button button-dark" id="add-album" type="button">Add album <span aria-hidden="true">＋</span></button>
+        </div>
+        <p class="admin-notice" id="albums-notice" role="status" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Album</th><th>Artist / year</th><th>Label</th><th>Price / status</th><th>Picture</th><th>Actions</th></tr></thead>
+            <tbody id="albums-list"></tbody>
+          </table>
+          <p class="list-empty" id="albums-empty">No albums yet. Add your first record.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog class="record-dialog" id="record-dialog" aria-labelledby="form-title">
+    <div class="dialog-heading">
+      <div><p class="eyebrow" id="form-kind"></p><h2 id="form-title"></h2></div>
+      <button class="dialog-close" id="close-dialog" type="button" aria-label="Close form">×</button>
+    </div>
+    <form id="record-form" novalidate>
+      <div id="form-fields" class="form-fields"></div>
+      <p class="form-message" id="validation-message" role="alert" aria-live="polite"></p>
+      <div class="dialog-actions">
+        <button class="button button-outline" id="cancel-form" type="button">Cancel</button>
+        <button class="button button-dark" id="save-record" type="submit">Save record</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3B2416">
+  <meta name="description" content="Dig through the 70s and 80s at Groove Crate, your neighborhood used vinyl record shop.">
+  <title>Groove Crate — Vintage vinyl</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="store-page">
+  <div class="announcement">New arrivals every Friday. Free shipping on orders over $50.</div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Groove Crate home">Groove Crate<span class="wordmark-dot">.</span></a>
+    <a class="nav-login" id="store-auth-link" href="login.html">Login <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Good records. Good times.</p>
+        <h1>Dig through<br>the 70s and 80s.</h1>
+        <p class="hero-intro">Pre-loved sounds, ready for another spin. Find your next favorite in the crate.</p>
+        <a class="button button-dark" href="#crate">Start digging <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Three colorful racing stripes">
+        <span class="stripe stripe-orange"></span>
+        <span class="stripe stripe-mustard"></span>
+        <span class="stripe stripe-avocado"></span>
+        <span class="hero-sun" aria-hidden="true">♫</span>
+      </div>
+    </section>
+
+    <section class="crate-section" id="crate">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">One more for the road</p>
+          <h2>The crate</h2>
+        </div>
+        <p class="record-count" id="record-count" aria-live="polite">Loading records…</p>
+      </div>
+
+      <div class="catalog-controls">
+        <label class="search-wrap">
+          <span class="visually-hidden">Search records by album or artist</span>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Search album or artist" autocomplete="off">
+        </label>
+        <label class="sort-wrap">
+          <span class="visually-hidden">Sort records</span>
+          <select id="sort-select">
+            <option value="newest">Newest year</option>
+            <option value="oldest">Oldest year</option>
+            <option value="name">Name A to Z</option>
+            <option value="price">Price low to high</option>
+          </select>
+        </label>
+      </div>
+      <div class="filter-scroller">
+        <div class="filter-chips" id="filter-chips" aria-label="Filter records"></div>
+      </div>
+      <p class="catalog-error" id="catalog-error" role="alert" hidden></p>
+      <div class="album-grid" id="album-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-record" aria-hidden="true">♫</span>
+        <h3>No records in this groove.</h3>
+        <p>Try a different decade, label, or search.</p>
+        <button class="button button-light" id="clear-filters" type="button">Clear filters</button>
+      </div>
+      <div class="load-more-wrap">
+        <button class="button button-light" id="load-more" type="button" hidden>Load 8 more records</button>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="index.html">Groove Crate<span class="wordmark-dot">.</span></a>
+    <p>Keep the needle moving.</p>
+    <small>© <span id="current-year"></span> Groove Crate</small>
+  </footer>
+  <script type="module" src="js/index.js"></script>
+</body>
+</html>
